@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="7+ years in security and risk, 20 to 40 risk cases reviewed daily, 98%+ OFAC alert accuracy, 100% SLA compliance">
+  <style>
+    .v{font:700 34px 'Segoe UI',Inter,Arial,sans-serif;fill:#FFFFFF}
+    .l{font:500 13.5px 'Segoe UI',Inter,Arial,sans-serif;fill:#BFD3EE}
+  </style>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10264F"/><stop offset="1" stop-color="#0A1838"/></linearGradient></defs>
+  <g>
+    <rect x="4" y="8" width="228" height="134" rx="14" fill="url(#g)" stroke="#1E3F7A"/><rect x="24" y="28" width="36" height="4" rx="2" fill="#5FD4FF"/>
+    <text x="24" y="80" class="v">7+ years</text><text x="24" y="108" class="l">security operations, fraud</text><text x="24" y="126" class="l">and AML investigations</text>
+  </g>
+  <g transform="translate(240,0)">
+    <rect x="4" y="8" width="228" height="134" rx="14" fill="url(#g)" stroke="#1E3F7A"/><rect x="24" y="28" width="36" height="4" rx="2" fill="#5FD4FF"/>
+    <text x="24" y="80" class="v">20 to 40</text><text x="24" y="108" class="l">merchant and customer risk</text><text x="24" y="126" class="l">cases reviewed daily</text>
+  </g>
+  <g transform="translate(480,0)">
+    <rect x="4" y="8" width="228" height="134" rx="14" fill="url(#g)" stroke="#1E3F7A"/><rect x="24" y="28" width="36" height="4" rx="2" fill="#FFB840"/>
+    <text x="24" y="80" class="v">98%+</text><text x="24" y="108" class="l">accuracy on OFAC alerts,</text><text x="24" y="126" class="l">15 to 25 AML cases a week</text>
+  </g>
+  <g transform="translate(720,0)">
+    <rect x="4" y="8" width="228" height="134" rx="14" fill="url(#g)" stroke="#1E3F7A"/><rect x="24" y="28" width="36" height="4" rx="2" fill="#5FD4FF"/>
+    <text x="24" y="80" class="v">100%</text><text x="24" y="108" class="l">SLA compliance on</text><text x="24" y="126" class="l">fund-hold documentation</text>
+  </g>
+</svg>
