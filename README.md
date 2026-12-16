@@ -122,7 +122,6 @@
 
 ## Education
 
-▸ <b>Master of Science, Management Information Systems</b>, Rivier University (2023 to 2024)<br>
 ▸ <b>Bachelor of Science, Information Systems / Management</b>, University of Namibia (2022)
 
 <br>
